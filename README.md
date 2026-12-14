@@ -1,5 +1,5 @@
 # DIY Arduino Handheld Game Console
-![DIY Handheld Game Console](konsol.jpg)
+<img width="720" height="1280" alt="DIY Handheld Game Console" src="https://github.com/user-attachments/assets/066c45a5-f636-4cbb-acc2-66dbb0a9a8a6" />
 
 
 Arduino Nano ve 1.28 inç yuvarlak TFT LCD ekran (GC9A01) kullanılarak geliştirilmiş taşınabilir el oyun konsolu projesi.
@@ -36,6 +36,8 @@ Arduino Nano ve 1.28 inç yuvarlak TFT LCD ekran (GC9A01) kullanılarak gelişti
 | **Buton 1–4** | Sinyal Uçları | D3, D4, D5, D6 |
 | **Buzzer** | + / - | D7 / GND |
 | **9V Pil** | + (Anahtarlı) / - | VIN / GND |
+
+[DIY Handheld Game Console.pdf](https://github.com/user-attachments/files/36345249/DIY.Handheld.Game.Console.pdf)
 
 ## Şema ve Dokümantasyon
 Devrenin KiCad tasarım dosyalarına ve şema çizimine [`hardware/`](hardware/) klasöründen ulaşabilirsiniz.
