@@ -40,4 +40,4 @@ Arduino Nano ve 1.28 inç yuvarlak TFT LCD ekran (GC9A01) kullanılarak gelişti
 [DIY Handheld Game Console.pdf](https://github.com/user-attachments/files/36345249/DIY.Handheld.Game.Console.pdf)
 
 ## Şema ve Dokümantasyon
-Devrenin KiCad tasarım dosyalarına ve şema çizimine [`hardware/`](hardware/) klasöründen ulaşabilirsiniz.
+Devrenin KiCad tasarım dosyalarına ve şema çizimine [`code/`](code/starfighter_2d/) klasöründen ulaşabilirsiniz.
