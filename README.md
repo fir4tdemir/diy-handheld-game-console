@@ -1,4 +1,6 @@
 # DIY Arduino Handheld Game Console
+![DIY Handheld Game Console](konsol.jpg)
+
 
 Arduino Nano ve 1.28 inç yuvarlak TFT LCD ekran (GC9A01) kullanılarak geliştirilmiş taşınabilir el oyun konsolu projesi.
 
