@@ -2,40 +2,42 @@
 <img width="720" height="1280" alt="DIY Handheld Game Console" src="https://github.com/user-attachments/assets/7efcdadb-2cd5-4361-8881-42ec9f753831" />
 
 
-Arduino Nano ve 1.28 inç yuvarlak TFT LCD ekran (GC9A01) kullanılarak geliştirilmiş taşınabilir el oyun konsolu projesi.
+# DIY Arduino Handheld Game Console
 
-## Özellikler
-- **Ekran:** 240x240 piksel yuvarlak TFT LCD (Software SPI tabanlı titreşimsiz çizim)
-- **Kontroller:** Çift eksenli analog joystick (basmalı butonlu) + 4 adet aksiyon butonu
-- **Ses:** Buzzer ile oyun içi ses efektleri
-- **Oyunlar:** Orb Jumper ve 2D Starfighter
+A portable handheld gaming console built using an Arduino Nano and a 1.28-inch round TFT LCD display (GC9A01).
 
-## Malzeme Listesi (BOM)
+## Features
+- **Display:** 240x240 pixel round TFT LCD (flicker-free rendering using Software SPI)
+- **Controls:** Dual-axis analog joystick (with integrated push-button) + 4 tactile action buttons
+- **Audio:** Piezo buzzer for in-game sound effects
+- **Games:** Orb Jumper and 2D Starfighter
+
+## Bill of Materials (BOM)
 - 1x Arduino Nano (ATmega328P)
-- 1x 1.28" Yuvarlak TFT LCD Ekran Modülü (GC9A01)
-- 1x Çift Eksenli Analog Joystick Modülü (KY-023)
-- 4x Push Buton (Tactile Switch)
+- 1x 1.28" Round TFT LCD Display Module (GC9A01)
+- 1x Dual-Axis Analog Joystick Module (KY-023)
+- 4x Tactile Push Buttons
 - 1x Buzzer
-- 1x Açma/Kapama Anahtarı (SPST)
-- 1x 9V Pil ve Pil Klipsi
-- Delikli Pertinaks ve Bağlantı Kabloları
+- 1x Power Toggle Switch (SPST)
+- 1x 9V Battery and Battery Clip
+- Perfboard and Jumper Wires
 
-## Pin Bağlantıları
+## Pinout & Wiring
 
-| Bileşen | Bileşen Pini | Arduino Nano Pini |
+| Component | Component Pin | Arduino Nano Pin |
 | :--- | :--- | :--- |
-| **GC9A01 Ekran** | VCC / BLK | 3V3 |
-| **GC9A01 Ekran** | GND | GND |
-| **GC9A01 Ekran** | SCL (SCK) | D13 |
-| **GC9A01 Ekran** | SDA (MOSI) | D11 |
-| **GC9A01 Ekran** | RES (RST) | D8 |
-| **GC9A01 Ekran** | DC | D9 |
-| **GC9A01 Ekran** | CS | D10 |
+| **GC9A01 Display** | VCC / BLK | 3V3 |
+| **GC9A01 Display** | GND | GND |
+| **GC9A01 Display** | SCL (SCK) | D13 |
+| **GC9A01 Display** | SDA (MOSI) | D11 |
+| **GC9A01 Display** | RES (RST) | D8 |
+| **GC9A01 Display** | DC | D9 |
+| **GC9A01 Display** | CS | D10 |
 | **Analog Joystick** | VCC / GND | 5V / GND |
 | **Analog Joystick** | VRx / VRy / SW | A0 / A1 / D2 |
-| **Buton 1–4** | Sinyal Uçları | D3, D4, D5, D6 |
+| **Buttons 1–4** | Signal Pins | D3, D4, D5, D6 |
 | **Buzzer** | + / - | D7 / GND |
-| **9V Pil** | + (Anahtarlı) / - | VIN / GND |
+| **9V Battery** | + (Switched) / - | VIN / GND |
 
 [DIY Handheld Game Console.pdf](https://github.com/user-attachments/files/36345249/DIY.Handheld.Game.Console.pdf)
 
